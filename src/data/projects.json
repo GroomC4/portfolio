@@ -1,0 +1,39 @@
+[
+  {
+    "id": "1",
+    "title": "E-Commerce Dashboard",
+    "description": "React와 AWS Cloudscape를 사용한 관리자 대시보드입니다. 실시간 데이터 시각화와 사용자 관리 기능을 제공합니다.",
+    "image": "/images/projects/ecommerce-dashboard.jpg",
+    "technologies": ["React", "TypeScript", "AWS Cloudscape", "Node.js", "MongoDB"],
+    "githubUrl": "https://github.com/example/ecommerce-dashboard",
+    "demoUrl": "https://demo.example.com",
+    "status": "completed"
+  },
+  {
+    "id": "2", 
+    "title": "Task Management App",
+    "description": "팀 협업을 위한 작업 관리 애플리케이션입니다. Kanban 보드와 실시간 알림 기능을 포함합니다.",
+    "image": "/images/projects/task-manager.jpg",
+    "technologies": ["Vue.js", "Vuetify", "Express.js", "PostgreSQL", "Socket.io"],
+    "githubUrl": "https://github.com/example/task-manager",
+    "status": "completed"
+  },
+  {
+    "id": "3",
+    "title": "Weather Forecast API",
+    "description": "다양한 기상 데이터를 제공하는 RESTful API 서비스입니다. 캐싱과 rate limiting을 구현했습니다.",
+    "image": "/images/projects/weather-api.jpg", 
+    "technologies": ["Python", "FastAPI", "Redis", "Docker", "AWS Lambda"],
+    "githubUrl": "https://github.com/example/weather-api",
+    "status": "in-progress"
+  },
+  {
+    "id": "4",
+    "title": "IoT Device Monitor",
+    "description": "IoT 디바이스들의 상태를 실시간으로 모니터링하는 대시보드입니다.",
+    "image": "/images/projects/iot-monitor.jpg",
+    "technologies": ["React", "AWS IoT Core", "DynamoDB", "CloudWatch"],
+    "githubUrl": "https://github.com/example/iot-monitor",
+    "status": "planned"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "JavaScript/TypeScript",
+    "level": 90,
+    "category": "language"
+  },
+  {
+    "name": "React",
+    "level": 85, 
+    "category": "frontend"
+  },
+  {
+    "name": "Node.js",
+    "level": 80,
+    "category": "backend"
+  },
+  {
+    "name": "Python", 
+    "level": 75,
+    "category": "language"
+  },
+  {
+    "name": "AWS",
+    "level": 70,
+    "category": "cloud"
+  },
+  {
+    "name": "Docker",
+    "level": 65,
+    "category": "devops"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "김개발자",
+  "title": "풀스택 개발자",
+  "description": "안녕하세요! 3년차 풀스택 개발자입니다. React, Node.js, AWS 클라우드 서비스를 주로 사용하며, 사용자 중심의 웹 애플리케이션 개발에 열정을 가지고 있습니다.",
+  "profileImage": "/images/profile/profile.jpg",
+  "status": [
+    {
+      "type": "success",
+      "text": "취업 준비 중"
+    },
+    {
+      "type": "in-progress", 
+      "text": "새로운 기술 학습 중"
+    }
+  ],
+  "contact": {
+    "email": "kim.developer@example.com",
+    "phone": "+82 10-1234-5678",
+    "location": "서울, 대한민국",
+    "linkedin": "https://linkedin.com/in/kim-developer",
+    "github": "https://github.com/kim-developer",
+    "blog": "https://kim-developer.blog",
+    "twitter": "https://twitter.com/kim_developer"
+  },
+  "skills": {
+    "frontend": ["React", "TypeScript", "Vue.js"],
+    "backend": ["Node.js", "Python", "Java"],
+    "cloud": ["AWS", "Docker", "CI/CD"]
+  }
+}
